@@ -6,6 +6,13 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>المصلحة البيداغوجية – غلوج يوسف</title>
+<meta name="description" content="المصلحة البيداغوجية – غلوج يوسف: منصة رقمية لتسيير المصلحة البيداغوجية في المدرسة الابتدائية — التلاميذ والأساتذة، التفويج، الغيابات، جداول التوقيت والإحصائيات والطباعة.">
+<meta property="og:title" content="المصلحة البيداغوجية – غلوج يوسف">
+<meta property="og:description" content="المصلحة البيداغوجية – غلوج يوسف: منصة رقمية لتسيير المصلحة البيداغوجية في المدرسة الابتدائية — التلاميذ والأساتذة، التفويج، الغيابات، جداول التوقيت والإحصائيات والطباعة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:url" content="https://terreyoucef-hue.github.io/pedagogie-ghloudj-youssef/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "المصلحة البيداغوجية – غلوج يوسف", "description": "المصلحة البيداغوجية – غلوج يوسف: منصة رقمية لتسيير المصلحة البيداغوجية في المدرسة الابتدائية — التلاميذ والأساتذة، التفويج، الغيابات، جداول التوقيت والإحصائيات والطباعة.", "inLanguage": "ar", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "author": {"@type": "Person", "name": "الأستاذ غلوج يوسف"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -64,7 +71,7 @@ h1,h2,h3{margin:0}
 .btn{border:none;border-radius:12px;padding:9px 16px;font-weight:800;font-size:14px;background:var(--primary);color:#fff;min-height:40px}
 .btn:hover{background:var(--primary-d)}
 .btn.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
-.btn.warn{background:var(--accent);color:#fff}
+.btn.warn{background:var(--accent);color:#23180a}
 .btn.danger{background:var(--danger);color:#fff}
 .btn.sm{padding:5px 10px;min-height:34px;font-size:13px;border-radius:9px}
 .btn:disabled{opacity:.45;cursor:not-allowed}
@@ -79,8 +86,8 @@ th{font-size:12px;color:var(--muted);font-weight:800;background:var(--surface2)}
 .tblwrap table th:first-child,.tblwrap table td:first-child{padding-inline-start:12px}
 .pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:800;background:var(--surface2);color:var(--ink)}
 .pill.red{background:#fbe9e7;color:var(--danger)} .pill.green{background:#e2f2e7;color:var(--ok)} .pill.amber{background:#fdf0d5;color:var(--warn)}
-html[data-theme="dark"] .pill.red{background:#3d2320} html[data-theme="dark"] .pill.green{background:#1d3325} html[data-theme="dark"] .pill.amber{background:#3a2f14}
-@media (prefers-color-scheme: dark){ .pill.red{background:#3d2320}.pill.green{background:#1d3325}.pill.amber{background:#3a2f14} }
+html[data-theme="dark"] .pill.red{background:#3d2320;color:#f3a49c} html[data-theme="dark"] .pill.green{background:#1d3325;color:#7fd6a8} html[data-theme="dark"] .pill.amber{background:#3a2f14;color:#f2d060}
+@media (prefers-color-scheme: dark){ .pill.red{background:#3d2320;color:#f3a49c}.pill.green{background:#1d3325;color:#7fd6a8}.pill.amber{background:#3a2f14;color:#f2d060} }
 .notif{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .notif:last-child{border-bottom:none}
 .notif .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:8px;flex:none}
@@ -186,6 +193,21 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
 .orline{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12.5px;margin:14px 0}
 .orline::before,.orline::after{content:"";flex:1;height:1px;background:var(--line)}
 </style>
+<style>
+/* Group C — انتقالات وعناصر واجهة أصلية (لا تغيّر أي وظيفة) */
+button,.btn,.mini-btn,.icon-btn,.icobtn,.btn-line,.btn-green,.btn-gold,.btn-sm{transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease,filter .18s ease}
+button:hover,.btn:hover{filter:brightness(1.07)}
+.card{transition:transform .18s ease,box-shadow .18s ease;animation:gcFade .45s ease}
+.card:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+@keyframes gcFade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* Group C — تباين الوضع الداكن */
+html[data-theme="dark"] a,html[data-theme="dark"] .bottomnav button.on,html[data-theme="dark"] .authtabs button.on{color:#4cc2a5}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) a,html:not([data-theme="light"]) .bottomnav button.on,html:not([data-theme="light"]) .authtabs button.on{color:#4cc2a5}}
+</style>
 </head>
 <body>
 
@@ -283,7 +305,7 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
     <div class="card"><h3 style="font-weight:900;margin-bottom:8px">التوزيع حسب الجنس ونسبة الحضور اليوم</h3><div id="chartGender" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"></div></div>
   </div>
   <div class="card mt" id="notifCard">
-    <div class="row" style="justify-content:space-between"><h3 style="font-weight:900">🔔 التنبيهات الحية</h3><button class="btn ghost sm" onclick="renderHome()">تحديث</button></div>
+    <div class="row" style="justify-content:space-between"><h3 style="font-weight:900">التنبيهات الحية</h3><button class="btn ghost sm" onclick="renderHome()">تحديث</button></div>
     <div id="notifList"></div>
   </div>
   <div class="card mt">
@@ -299,9 +321,9 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
     </div>
   </div>
   <div class="grid g3 mt">
-    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">📊 الدفتر الإحصائي</h3><p class="sub">جداول ثابتة التنسيق تُملأ آلياً من بياناتك مع فحص ذكي للأخطاء قبل الاعتماد.</p><button class="btn sm" data-perm="stats" onclick="go('stats')">فتح الدفتر الإحصائي</button></div>
-    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">🖨 استوديو الطباعة الاحترافي</h3><p class="sub">حجم الورق والاتجاه والهوامش والمقياس والألوان والترويسة والتذييل مع معاينة حية.</p><button class="btn sm ghost" data-perm="studio" onclick="go('studio')">فتح الاستوديو</button></div>
-    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">🔤 الخطوط</h3><p class="sub">خطوط عربية مدمجة (القاهرة، أميري، نسخ) واستيراد خطوط من جهازك تُطبق فوراً.</p><button class="btn sm ghost" data-perm="studio" onclick="go('studio');setTimeout(function(){var e=document.getElementById('fontCard');if(e)e.scrollIntoView({behavior:'smooth'})},120)">اختيار / استيراد خط</button></div>
+    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">الدفتر الإحصائي</h3><p class="sub">جداول ثابتة التنسيق تُملأ آلياً من بياناتك مع فحص ذكي للأخطاء قبل الاعتماد.</p><button class="btn sm" data-perm="stats" onclick="go('stats')">فتح الدفتر الإحصائي</button></div>
+    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">استوديو الطباعة الاحترافي</h3><p class="sub">حجم الورق والاتجاه والهوامش والمقياس والألوان والترويسة والتذييل مع معاينة حية.</p><button class="btn sm ghost" data-perm="studio" onclick="go('studio')">فتح الاستوديو</button></div>
+    <div class="card"><h3 style="font-weight:900;margin-bottom:6px">الخطوط</h3><p class="sub">خطوط عربية مدمجة (القاهرة، أميري، نسخ) واستيراد خطوط من جهازك تُطبق فوراً.</p><button class="btn sm ghost" data-perm="studio" onclick="go('studio');setTimeout(function(){var e=document.getElementById('fontCard');if(e)e.scrollIntoView({behavior:'smooth'})},120)">اختيار / استيراد خط</button></div>
   </div>
 </section>
 
@@ -602,7 +624,7 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
   <h2>الإعدادات وبيانات المؤسسة</h2>
   <p class="sub">بيانات المؤسسة، تدفق الاستيراد الموجه، بطاقات استيراد RGF، إسناد القاعات، الألوان، والنسخ الاحتياطي.</p>
   <div class="card mb" style="border-color:var(--primary)">
-    <h3 style="font-weight:900;margin-bottom:6px">👤 حسابي وبطاقة تسجيلي</h3>
+    <h3 style="font-weight:900;margin-bottom:6px">حسابي وبطاقة تسجيلي</h3>
     <div id="accountBody"><p class="sub">جارٍ التحميل…</p></div>
   </div>
   <div class="card" style="border-color:var(--primary)">
@@ -693,7 +715,7 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
   <p class="sub">تصدير ذكي للقوائم، لوحة تحكم احترافية في الطباعة تُطبق على الدفتر الإحصائي وكل الوثائق والتقارير، واستيراد خطوط تُطبق فوراً على الواجهة والمطبوعات.</p>
 
   <div class="card mb">
-    <h3 style="font-weight:900">📤 التصدير الذكي</h3>
+    <h3 style="font-weight:900">التصدير الذكي</h3>
     <p class="sub">قوائم التلاميذ للسنة الحالية والسابقة (مع أرشيف السنة السابقة)، وقوائم ومعلومات الأساتذة والمربين كاملة، وكل ما يفيد في ملء الدفتر الإحصائي دون أخطاء — بصيغتي Excel وPDF (عبر الطباعة).</p>
     <div class="row">
       <div class="field grow"><label>السنة الدراسية</label><select id="sxYear"></select></div>
@@ -709,7 +731,7 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
   </div>
 
   <div class="card mb">
-    <h3 style="font-weight:900">🖨 استوديو الطباعة الاحترافي</h3>
+    <h3 style="font-weight:900">استوديو الطباعة الاحترافي</h3>
     <p class="sub">تُحفظ هذه الإعدادات وتُطبق على كل طباعة من التطبيق: الدفتر الإحصائي، الوثائق، التقارير، القوائم وجداول التوقيت.</p>
     <div class="form-grid">
       <div class="field"><label>حجم الورق</label><select id="psSize"><option value="A4">A4</option><option value="A3">A3</option></select></div>
@@ -734,7 +756,7 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
   </div>
 
   <div class="card" id="fontCard">
-    <h3 style="font-weight:900">🔤 الخطوط — مدمجة ومستوردة</h3>
+    <h3 style="font-weight:900">الخطوط — مدمجة ومستوردة</h3>
     <p class="sub">اختر خطاً عربياً مدمجاً أو استورد خطاً من جهازك (.ttf / .otf / .woff / .woff2) — يُطبق فوراً على واجهة التطبيق وعلى كل المطبوعات.</p>
     <div class="grid g3" id="fontGrid"></div>
     <div class="row mt">
@@ -774,13 +796,13 @@ select.inline{width:auto;display:inline-block;padding:4px 6px;font-size:13px}
   <div class="menu-grid" id="moreGrid"></div>
 </section>
 
-<footer class="foot">المصلحة البيداغوجية • من إعداد الأستاذ غلوج يوسف، ناظر التعليم الابتدائي<br>مدرسة 08 ماي 45 أولاد رشاش – ولاية خنشلة • جميع الحقوق محفوظة © 2026</footer>
+<footer class="foot">المصلحة البيداغوجية • من إعداد الأستاذ غلوج يوسف، ناظر التعليم الابتدائي<br>مدرسة 08 ماي 45 أولاد رشاش – ولاية خنشلة • جميع الحقوق محفوظة © 2026<br>من إعداد الأستاذ غلوج يوسف ناظر التعليم الابتدائي مدرسة 08 ماي 45 أولاد رشاش ولاية خنشلة جميع الحقوق محفوظة 2026</footer>
 </main>
 
 <nav class="bottomnav" id="bottomNav"></nav>
 
 <!-- Modal -->
-<div class="overlay" id="overlay"><div class="sheet"><button class="x" onclick="closeSheet()">✕</button><div id="sheetBody"></div></div></div>
+<div class="overlay" id="overlay"><div class="sheet"><button class="x" onclick="closeSheet()" aria-label="إغلاق">✕</button><div id="sheetBody"></div></div></div>
 <div class="toast" id="toast"></div>
 <div id="printArea"></div>
 
